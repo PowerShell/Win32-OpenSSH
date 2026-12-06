@@ -6,6 +6,12 @@ which has instructions for [building](https://github.com/PowerShell/Win32-OpenSS
 
 ### Release History
 
+> **Known issue in 10.4.0.0p1-Preview:** SSH sessions can omit the user `PATH`
+> (`HKCU\Environment\Path`), so commands available in a local Windows terminal
+> can be missing over SSH. See [#2474](https://github.com/PowerShell/Win32-OpenSSH/issues/2474)
+> for the symptoms and reproduction. [The fix](https://github.com/PowerShell/openssh-portable/pull/888)
+> merged after this preview was published.
+
 | Date | Version | Release with source |
 |---|---|---|
 | 2026-10-20 | 10.4.0.0 | https://github.com/PowerShell/openssh-portable/releases/tag/v10.4.0.0 |
